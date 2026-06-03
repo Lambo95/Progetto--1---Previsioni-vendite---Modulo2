@@ -1,0 +1,22 @@
+Progetto #1 — Previsioni vendite
+Traccia:
+Lavorare su un dataset di vendite storiche per comprendere i dati, pulirli, trasformarli e produrre delle
+previsioni di base usando metodi semplici e direttamente implementabili con Pandas e Python “puro”.
+Dataset (esempio di struttura)
+Data — data della vendita
+Prodotto — nome o codice prodotto
+Vendite — quantità venduta quel giorno
+Prezzo — prezzo unitario (opzionale)
+I dati possono contenere valori mancanti, duplicati o inconsistenze.
+Consegna
+Parte 1 - Caricamento e esplorazione dati
+1. Leggere il dataset con Pandas.
+2. Visualizzare le prime righe, la struttura (.info()), e statistiche descrittive (.describe()).
+Parte 2 - Pulizia
+3. Gestire valori mancanti (es. sostituire con 0 o media).
+4. Rimuovere duplicati.
+5. Verificare che i tipi di dato siano corretti (date come datetime, quantità come numeri, ecc.).
+Parte 3 - Analisi esplorativa
+6. Calcolare vendite totali per prodotto.
+7. Individuare il prodotto più venduto e quello meno venduto.
+8. Calcolare vendite medie giornaliere.
